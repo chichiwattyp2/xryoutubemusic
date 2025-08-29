@@ -1,0 +1,40 @@
+:root {
+  --brand-bg: #0b0f14;
+  --brand-panel: rgba(12, 16, 22, 0.88);
+  --brand-primary: #38e8b0;   /* Stash/ilabs accent - tweak as needed */
+  --brand-accent: #8bd4ff;    /* secondary accent */
+  --brand-text: #e6f0ff;
+  --brand-muted: #9fb3c8;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  background: var(--brand-bg);
+  color: var(--brand-text);
+  font-family: "DM Sans", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+.ui-panel {
+  background: var(--brand-panel);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 12px;
+  padding: 10px 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+  backdrop-filter: blur(6px);
+}
+
+button.brand {
+  background: var(--brand-primary);
+  border: none;
+  color: #081015;
+  font-weight: 700;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+button.brand:disabled { opacity: .6; cursor: not-allowed; }
+.small { color: var(--brand-muted); font-size: 12px; }
+.brand-row { display: flex; align-items: center; gap: 10px; }
+.brand-row img { height: 26px; }
